@@ -1,0 +1,41 @@
+form {
+  border: 1px solid #111111;
+  padding: 20px;
+  border-radius: 5px;
+}
+body{
+font-family:Arial;
+background-color:#f2f2f2;
+margin:20px;
+}
+
+h1{
+text-align:center;
+color:green;
+}
+
+.container{
+margin-top:50px;
+justify-content:center;
+display:flex;
+gap:80px;
+}
+
+.product{
+border:2px solid black;
+padding:50px;
+text-align:center;
+background-color:white;
+}
+
+button{
+background-color:green;
+color:white;
+padding:10px 20px;
+border:none;
+cursor:pointer;
+}
+
+button:hover{
+background-color:darkgreen;
+}
